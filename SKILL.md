@@ -5,8 +5,8 @@ description: >
   and show current branch status (open PR, merged, or in-progress).
 allowed-tools: Bash(git:*), Bash(gh:*), Skill
 metadata:
-  author: Venture Squad LTD
-  version: "0.1"
+  author: Venture Squad Limited
+  version: "0.2"
 ---
 
 Prime the session by running the steps below. **Each Bash call must be a single command** — never combine commands with `&&` or `;`. Present all output to the user.
